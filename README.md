@@ -2,7 +2,7 @@
 
 I lead ecommerce programs and build multiplayer games. I led a same-day delivery rollout across 800+ stores, and I'm developing [Valor MMO](https://www.valormmo.com/) in C++ with Unreal Engine.
 
-[Portfolio](https://www.mattfouts.com/) · [Résumé](https://www.mattfouts.com/resume/) · [LinkedIn](https://www.linkedin.com/in/matthewfouts/)
+[Portfolio](https://www.mattfouts.com/) · [Executive Leadership Résumé](https://www.mattfouts.com/resume/) · [LinkedIn](https://www.linkedin.com/in/matthewfouts/)
 
 ## Unreal Engine tools
 
