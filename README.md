@@ -1,8 +1,31 @@
 # Matthew Fouts
 
-I lead ecommerce programs and build software. I've helped bring same-day delivery to hundreds of stores, and I'm building a medieval multiplayer game in Unreal Engine.
+I lead ecommerce programs and build multiplayer games. I led a same-day delivery rollout across 800+ stores, and I'm developing [Valor MMO](https://www.valormmo.com/) in C++ with Unreal Engine.
 
 [Portfolio](https://www.mattfouts.com/) · [Résumé](https://www.mattfouts.com/resume/) · [LinkedIn](https://www.linkedin.com/in/matthewfouts/)
+
+## Unreal Engine tools
+
+While testing [Valor MMO](https://www.valormmo.com/), I often need to know what changed between two builds. Two runs can have exactly the same number of failures even when a new test broke and an old one recovered.
+
+[**Unreal Release Guardian**](https://github.com/Yidini/unreal-release-guardian) compares individual tests across automation reports and flags missing coverage, new warnings and slowdowns. In a [reproducible benchmark](https://github.com/Yidini/unreal-release-guardian#reproduce-the-benchmark), it found all 100 introduced failures in two synthetic reports of 10,000 tests each. The median comparison took **53.3 ms** over seven runs on Windows 11 with Python 3.14.
+
+| Tool | What you can try |
+| --- | --- |
+| [Unreal Network Profiler](https://github.com/Yidini/unreal-network-profiler) | Compare two sample captures where bandwidth drops 10% while packet rate climbs 25%. |
+| [Unreal Crash Analyzer](https://github.com/Yidini/unreal-crash-analyzer) | Find the recurring GPU crash in four sample reports without uploading any logs. |
+| [Unreal Build Coordinator](https://github.com/Yidini/unreal-build-coordinator) | Plan eight jobs across three machines and export a CI matrix. |
+
+All four tools run offline with the Python standard library. Each repository includes synthetic examples and automated tests.
+
+### Unreal Engine 6 pull requests
+
+I submitted four changes to UE6. Each link shows the current review status.
+
+- [Character movement](https://github.com/UnrealEngine/UnrealEngine/pull/5) — Apply the same time limit when combining moves after a player releases the controls.
+- [D3D11 diagnostics](https://github.com/UnrealEngine/UnrealEngine/pull/4) — Preserve the driver's device removal reason when a sync query fails.
+- [Insights CSV exports](https://github.com/UnrealEngine/UnrealEngine/pull/6) — Keep timer and thread names containing commas or quotes in one field.
+- [Sky lighting](https://github.com/UnrealEngine/UnrealEngine/pull/7) — Synchronize the last two partial sums in the distant skylight shader.
 
 ## Websites and projects
 
@@ -36,7 +59,7 @@ At American Eagle, I led the team that launched [same-day delivery with DoorDash
 
 At Rural King, I led the [migration from Magento 1 to Magento 2](https://www.mattfouts.com/work/rural-king-magento-migration/) alongside work on order management and store pickup.
 
-## Open-source tools
+## Ecommerce, web and testing tools
 
 These Python tools run locally with the standard library. Each includes examples and tests.
 
